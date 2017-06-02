@@ -5,4 +5,12 @@ Will be delivered for the first time in September 2017, in the CPA program, as W
 
 ### About this web site
 
-More to come.  
+Here are links to content that any course needs:  
+
+[Daily/weekly notes](notes)  
+
+[Learning resources](resources)  
+
+[Weekly schedule](weeklyschedule)  
+
+On the right side, you will also see the "research notes" that were created during the time the course was being developed.  
