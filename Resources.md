@@ -40,7 +40,18 @@ JSFiddle, JS Bin
 
 FYI - The Monaco Editor is the code editor that powers VS Code.  
 [Info page is here](https://microsoft.github.io/monaco-editor/index.html)  
+
+[Angular 4: From Theory to Practice](https://www.amazon.ca/dp/B01N9S0CZN/ref=docs-os-doi_0) - Asim Hussain (free!)  
+![Angular 4](images/book-angular-4-theory-practice.png)  
+
+[Beginning Angular 2](https://www.amazon.com/Beginning-Angular-Typescript-updated-ebook/dp/B01N9ZUHBA/) - Greg Lim  
+![Book Beginning Angular 2](images/book-beginning-angular-2.png)
+
 <br>
+
+### Books
+
+Have downloaded this to my Amazon Kindle Cloud Reader
 
 ### Technologies
 
@@ -71,5 +82,8 @@ RxJS (ReactiveX library for JavaScript) - compose async and event-based programs
 Was known as "Reactive Extensions"  
 [reactivex.io - official docs](http://reactivex.io/rxjs/manual/overview.html#introduction)  
 
+**HTML and CSS**  
+[CSS Selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors) - MDN  
+[CSS Attribute Selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors) - MDN  
 
 
