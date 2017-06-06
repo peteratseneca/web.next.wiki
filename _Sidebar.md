@@ -1,4 +1,6 @@
 Research notes  
+[2017-06-06 Mon](2017-06-06-research)  
+[2017-06-05 Tue](2017-06-05-research)  
 [2017-06-02 Fri](2017-06-02-research)  
 [2017-06-01 Thu](2017-06-01-research)  
 [2017-05-31 Wed](2017-05-31-research)  

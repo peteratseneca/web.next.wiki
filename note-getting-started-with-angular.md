@@ -35,7 +35,13 @@ Object has some key-value pairs
 selector: name of custom HTML element that this component controls  
 directives
 
-[Component](https://angular.io/docs/ts/latest/guide/glossary.html#!#component) - App class responsible for exposing data to a view, and handling the view's display and user interaction logic. (Is the "controller" role in the pure MVC pattern (and not the ASP.NET MVC pattern).)
+[Component](https://angular.io/docs/ts/latest/guide/glossary.html#!#component) - App class responsible for exposing data to a view, and handling the view's display and user interaction logic. (Is the "controller" role in the pure MVC - not "ASP.NET MVC" - pattern.) A plain class becomes a component by adding the "@Component() decorator. 
+
+More info about a component: Should be lean. Don't fetch data from a server. Or validate user input (huh?). Delegate these tasks to a service.  
+
+A component's job is to enable the user experience and nothing more. It mediates between the view (rendered by the template) and the application logic (which often includes some notion of a model). A good component presents properties and methods for data binding. It delegates everything nontrivial to services.
+
+Angular help you follow these principles by making it easy to factor your application logic into services and make those services available to components through dependency injection.
 
 [Template](https://angular.io/docs/ts/latest/guide/glossary.html#!#template) - Some HTML for a view, guided (controlled) most often by a component. 
 
@@ -46,14 +52,21 @@ More info about a view: Often contains other views. A view may be loaded/unloade
 [Directive]() - Most fundamental feature. Associated with an HTML element or attribute. Responsible for creating, updating, interacting with an HTML element in the browser DOM.
 
 More info about a directive: Can be one of three kinds:
-* component directive - Combines an HTML template with logic/code (in a class) to render a view, which ends up as a "component". Building block of an app. Most common.
-* attribute directive - Listen to and modify other HTML elements etc. 
-* structural directive - Render and modify HTML layout. 
+* Component directive - Combines an HTML template with logic/code (in a class) to render a view, which ends up as a "component". Building block of an app. Most common.
+* [Attribute directive](https://angular.io/docs/ts/latest/guide/attribute-directives.html) - Listen to and/or modify an HTML element. Changes the appearance or behaviour of an element, component, or another directive. Their syntax looks like an HTML attribute (hence their name). For example, `<input [(ngModel)]="hero.name">`
+* [Structural directive](https://angular.io/docs/ts/latest/guide/structural-directives.html) - Render and modify HTML layout. For example, `*ngFor` will repeatedly render the element. And, `*ngIf` will render the element if the condition is true.  
 
-[Decorator]() - An ES2016 function syntax to define metadata for a class, its members, and function arguments. Add just above, or to the left, of the item. 
+[Decorator]() - An ES2016 function syntax to define metadata for a class, its members, and function arguments. Add just above, or to the left, of the item.  
 
 [Router]() - View navigation, which causes view replacement (destruction, creation). Configure routing for a component by using `RouterConfig`. 
 
+[Service]() - Task needed by the app. Small and focused. Is a class with an `@Injectable` decorator. For example, logging, data, message, calculator, etc. Taken together, all services in an app are considered to be "application logic".  
+
+[Injector]() - Angular piece (not sure what word to use) that maintains a container of service instances that it has previously created. A service is created when it is accessed for the first time. 
+
+More about dependency injection: During compilation, Angular looks at constructor types. And "providers", which are declarations. Together, those are the services that the injector maintains.
+
+Add providers to the root module, which makes the same instance available everywhere in the app. Or add to a component, and the service will exist only for the use of that component.
 <br>
 
 #### Defining input and output properties
