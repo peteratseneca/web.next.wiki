@@ -5,7 +5,7 @@ Please note that this schedule may change.
 
 Week | Topic theme and coverage | Due | Value
 :---: | --- | :---: | :---:
-1 | tba
+1 | Introduction to front end development, dev environment setup, preparing the back end, creating a standard "base" back end project, 
 2 | tba
 3 | tba
 
