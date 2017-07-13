@@ -1,4 +1,5 @@
 Research notes  
+[2017-07-13 Thu](2017-07-13-research)  
 [2017-06-06 Tue](2017-06-06-research)  
 [2017-06-05 Mon](2017-06-05-research)  
 [2017-06-02 Fri](2017-06-02-research)  
