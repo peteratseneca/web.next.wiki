@@ -1,5 +1,5 @@
 Research notes  
-[2017-10-27 Fri](2017-10-27-research)  
+[2017-10-30 Mon](2017-10-30-research)  
 [2017-10-26 Thu](2017-10-26-research)  
 [2017-10-20 Fri](2017-10-20-research)  
 [2017-10-19 Thu](2017-10-19-research)  
