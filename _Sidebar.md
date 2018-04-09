@@ -1,4 +1,5 @@
 Research notes  
+[2018-04-09 Mon](2018-04-09-research)  
 [2018-04-02 Mon](2018-04-02-research)  
 [2018-03-20 Tue](2018-03-20-research)  
 [2017-11-08 Wed](2017-11-08-research)  
